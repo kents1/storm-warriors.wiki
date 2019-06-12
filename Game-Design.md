@@ -3,8 +3,9 @@ A `Game` represents a currently running game with 0 or more `Player`s.  The `Gam
 `Game` holds a `Deck` for the Storm Warriors and a `Deck` of the game play cards.
 
 `Game` has the following actions
-* `void addPlayer(Player player);`
+* `void add(Player player);`
 * `boolean isReadyToPlay();`
 * `void updateCurrentPlayersHand();`
+* `void apply(Card card);`
 
 `BaseDeckGame` is an implementation of `Game` using the base `Deck`

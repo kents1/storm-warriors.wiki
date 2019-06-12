@@ -11,14 +11,14 @@
 `Main()`<br/> 
 &nbsp;&nbsp;`--> new GameStateManager()`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`--> new Game()`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Dice`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Dice`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Set<Player>`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Dice` (8 sided)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Dice` (20 sided)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Set<Player>` (players)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Hand`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Set<Card>`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Set<Card>` (game pack cards)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Set<Card>` (warriors)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> new Deck()` (warriors)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Set<Card>`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> new Deck()`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Set<Card>`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> new Deck()`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> new Deck()` (game pack)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Set<Card>`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`--> new UI()`<br/>

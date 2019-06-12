@@ -8,10 +8,10 @@
 * [Player Design](https://github.com/kents1/storm-warriors/wiki/Player-Design)
 * [UI Design](https://github.com/kents1/storm-warriors/wiki/UI-Design)
 
-`Main()`\
-`--> new GameStateManager()`
-         `--> new Game()`
-                  --> Set<Player>
-                  --> Deck
-                  --> Deck
-         `--> new UI()`
+`Main()`<br/> 
+&nbsp;&nbsp;`--> new GameStateManager()`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`--> new Game()`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Set<Player>`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> new Deck()`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> new Deck()`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`--> new UI()`<br/>

@@ -1,0 +1,1 @@
+A `Game` represents a currently running game with 0 or more `Player`s

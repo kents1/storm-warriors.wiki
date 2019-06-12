@@ -1,0 +1,1 @@
+A `Player` represents a single player within the `Game`

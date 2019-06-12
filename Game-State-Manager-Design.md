@@ -5,3 +5,6 @@ The `GameStateManager` co-ordinates the game play mechanics with the user interf
 * INITIALISING
 * PLAYING
 * ENDED
+
+It has the following actions
+* `void prepareGame() throws InsufficientPlayersException;`

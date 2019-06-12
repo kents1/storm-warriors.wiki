@@ -1,0 +1,1 @@
+A `Hand` represents the current cards in play for each player.

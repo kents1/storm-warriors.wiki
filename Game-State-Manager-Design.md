@@ -9,3 +9,4 @@ The `GameStateManager` co-ordinates the game play mechanics with the user interf
 It has the following actions
 * `void prepareGame() throws InsufficientPlayersException;`
 * `void playTurn() throws InvalidGameStateException;`
+* `void endTurn() throws InvalidGameStateException;`

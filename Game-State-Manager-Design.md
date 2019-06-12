@@ -1,0 +1,1 @@
+The `GameStateManager` co-ordinates the game play mechanics with the user interface by running the game and managing input and output to and from the user interface.

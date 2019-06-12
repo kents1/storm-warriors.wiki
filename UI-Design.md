@@ -1,4 +1,4 @@
-The `UI` represents the method of capturing input and displaying output to the user.  The `UI` is an `Observer` of the `Game` state.
+The `UI` represents the method of capturing input and displaying output to the user.  The `UI` is an `Observer` of the `Game` drawn `Card`s.
 
 `UI` has the following actions
 * `Player waitForPlayer();`

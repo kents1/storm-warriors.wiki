@@ -1,0 +1,1 @@
+The `UI` represents the method of capturing input and displaying output to the user.

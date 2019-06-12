@@ -5,6 +5,7 @@ A `Game` represents a currently running game with 0 or more `Player`s.  The `Gam
 `Game` has the following actions
 * `void add(Player player);`
 * `boolean isReadyToPlay();`
+* `initialiseGame();`
 * `void updateHand();`
 * `void apply(Card card);`
 

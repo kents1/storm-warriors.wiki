@@ -12,6 +12,8 @@
 &nbsp;&nbsp;`--> new GameStateManager()`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`--> new Game()`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Set<Player>`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Hand`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> Set<Card>`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> new Deck()`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--> new Deck()`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`--> new UI()`<br/>

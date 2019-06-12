@@ -11,4 +11,7 @@
 `Main()`\
 `--> new GameStateManager()`
          `--> new Game()`
+                  --> Set<Player>
+                  --> Deck
+                  --> Deck
          `--> new UI()`

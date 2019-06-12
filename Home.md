@@ -7,3 +7,8 @@
 * [Game State Manager Design](https://github.com/kents1/storm-warriors/wiki/Game-State-Manager-Design)
 * [Player Design](https://github.com/kents1/storm-warriors/wiki/Player-Design)
 * [UI Design](https://github.com/kents1/storm-warriors/wiki/UI-Design)
+
+Main()
+--> new GameStateManager()
+        --> new Game()
+        --> new UI()

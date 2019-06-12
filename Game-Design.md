@@ -1,4 +1,4 @@
-A `Game` represents a currently running game with 0 or more `Player`s.  The `Game` state is `Observable` by the `UI`.
+A `Game` represents a currently running game with 0 or more `Player`s.  The `Game` `Card`s are `Observable` by the `UI`.
 
 `Game` holds a `Deck` for the Storm Warriors and a `Deck` of the game play cards.
 

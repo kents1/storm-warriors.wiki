@@ -1,0 +1,1 @@
+There are two kinds of Die in play for this game, an 8-sided and a 20-sided.

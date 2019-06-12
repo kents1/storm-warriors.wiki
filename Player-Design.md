@@ -4,3 +4,4 @@ A `Player` has the following actions
 * `String getName();`
 * `Card drawCard(Deck deck, boolean isFaceUp);`
 * `void updateHand(Deck deck);`
+* `void playCard(Hand hand);`

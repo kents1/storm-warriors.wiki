@@ -1,1 +1,1 @@
-Handles incoming input from various devices.
+The `InputHandler` handles incoming input from various devices.

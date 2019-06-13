@@ -6,3 +6,4 @@ A `Hand` has the following actions
 * `void place(Card card);`
 * `void discard(Card card);`
 * `void updateFrom(Deck deck);`
+* `Set<Card> view();`

@@ -1,1 +1,1 @@
-The `UI` represents the method of capturing input and displaying output to the user.  The `UI` is an `Observer` of the `Game` drawn `Card`s.
+The `UI` represents the method of capturing input and displaying output to the user.

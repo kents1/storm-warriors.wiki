@@ -1,0 +1,1 @@
+Handles incoming input from various devices.

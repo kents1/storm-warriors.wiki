@@ -6,6 +6,7 @@
 * [Hand Design](https://github.com/kents1/storm-warriors/wiki/Hand-Design)
 * [Game Design](https://github.com/kents1/storm-warriors/wiki/Game-Design)
 * [Game State Manager Design](https://github.com/kents1/storm-warriors/wiki/Game-State-Manager-Design)
+* [Input Handler Design](https://github.com/kents1/storm-warriors/wiki/Input-Handler-Design)
 * [Player Design](https://github.com/kents1/storm-warriors/wiki/Player-Design)
 * [UI Design](https://github.com/kents1/storm-warriors/wiki/UI-Design)
 

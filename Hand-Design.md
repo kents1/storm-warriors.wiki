@@ -5,4 +5,4 @@ A `Hand` has the following actions
 * `void add(Card card);`
 * `void place(Card card);`
 * `void discard(Card card);`
-* `void update(Deck deck);`
+* `void updateFrom(Deck deck);`

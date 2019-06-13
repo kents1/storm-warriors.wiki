@@ -2,7 +2,4 @@ A `Player` represents a single player within the `Game`.  A `Player` holds a cur
 
 A `Player` has the following actions
 * `String name();`
-* `Card drawCard(Deck deck, boolean isFaceUp);`
 * `Hand hand();`
-* `void updateHand(Deck deck);`
-* `void playCard(Hand hand);`
